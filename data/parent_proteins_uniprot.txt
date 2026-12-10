@@ -1,0 +1,10 @@
+Source: https://rest.uniprot.org/uniprotkb/search?query=%28organism_id%3A9606%29+AND+%28accession%3AP00156+OR+accession%3AP03905+OR+accession%3AP03923+OR+accession%3AP04083+OR+accession%3AP06454+OR+accession%3AP07108+OR+accession%3AP0DMV8+OR+accession%3AP10176+OR+accession%3AP12074+OR+accession%3AP30086+OR+accession%3AP30279+OR+accession%3AP62191+OR+accession%3AP62328+OR+accession%3AP62861+OR+accession%3AP62937+OR+accession%3AP62942+OR+accession%3AP68871+OR+accession%3AP69905+OR+accession%3AP99999+OR+accession%3AQ92686+OR+accession%3AQ93079%29&format=fasta&includeIsoform=true&size=500
+UniProt release: 2026_04
+UniProt release date: 04-November-2026
+Python: 3.11.17
+Reference coverage: 21 canonical human UniProtKB accessions and 10 alternative isoforms.
+Method: exact sequence matching with 1-based inclusive coordinates on each FASTA record.
+SHA256 cryptide_36_comparison_FA (1).csv: 666b94e76cadce6588b8705e9240adb1898b34508b70aca904691eaa0877610b
+SHA256 parent_proteins.fasta: 61b8328a972edf3177e9275c02713daf3a716f7a50a0896486b6f0b9fa0f0513
+SHA256 map_peptide_positions.py: 3087ea3c677165a067c38aeffd335111173fd41bce76a4b756bd3b50a2adac82
+SHA256 peptide_coordinates.csv: 9a65b098f9154b68a7dc414771c2ab202740533a8ea8e217b08f01b156e93497
