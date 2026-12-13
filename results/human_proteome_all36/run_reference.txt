@@ -1,0 +1,16 @@
+Run date: 2026-12-13 (Asia/Tehran). Python 3.11.17. See README for the commands for all stages.
+Human UniProtKB reference proteome UP000005640, taxonomy 9606.
+UniProt release 2026_04 (04-November-2026).
+Reference download: https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000005640+AND+organism_id%3A9606&format=fasta&includeIsoform=true&compressed=true
+Records: 286017; residues: 112407243; trembl: 243472; named_isoforms: 22131; swissprot: 42545
+FASTA SHA256: c8b81b116cb87cd6f7e8670f947c2c93bfd06137166e78c1b4f5bcc5e9816ad6
+The named_isoforms count is the number of accessions with a hyphenated suffix; unreviewed alternate translations also occur in the reference.
+BLAST+ 2.17.0, NCBI macOS arm64 portable executable.
+BLASTP executable SHA256: 753f0695a39ba19b2d351b0bb851b6051169b8b9e22c095fd634cc2a93cddf55
+Scoring: PAM30, gap open 9, gap extension 1, SEG off, composition-based statistics off, one-hit seeding. BLAST+ default hit cap applies.
+Exact scan: all 36 full-length unmodified amino acid strings across every reference record, 1-based inclusive positions. Multiple placements in the same record are retained. The GN field is a sequence record annotation; a shared gene label is not experimental parent attribution.
+Per-peptide result: 31 exact in the reference, 5 without an exact placement. 19 of the 31 exact matches occur under at least one other explicitly annotated gene. 1,731 placements total.
+BLASTP-short: 36 full sequences, seed word sizes 2 and 3, E-value cutoff 100, with 7,937 report rows including no-hit rows. Exact BLAST hits were reported for 29 peptides. The two 4-mers (CP24 and CP34) had exact string placements but no BLAST hit at these settings.
+Orthology: live NCBI Datasets orthology group records, exact gene assignments by taxon ID and reviewed UniProt accession. The relevant residue interval was projected using a full canonical-protein Needleman-Wunsch alignment (match +2, mismatch -1, linear gap -3, diagonal first for tied scores). Both rat and mouse DBI were checked for CP22. The mouse PPIA–human PPIA group is real; CP23 was not projected because the reported peptide does not exactly match the proposed mouse PPIA precursor.
+Sequence occurrence is independent of evidence for proteolytic release, the listed post-translational modification, endogenous intracellular detection or experimentally established function.
+Four-residue sensitivity check: repeat Step 3 with --ids CP24 CP34 and --evalue 20000. Exact alignment rows by seed: CP24/word 2=514, CP24/word 3=514, CP34/word 2=226, CP34/word 3=226. These alignment row counts are subject to reporting limits; use the exhaustive exact scan for total placements.

@@ -1,0 +1,11 @@
+peptide_id	peptide_name	exact_match	category	subject	query_alignment	subject_alignment	identical	alignment_length	peptide_coverage	evalue	bitscore
+CP20	FE3	no	top_scoring_hit	tr|H0YIV9|H0YIV9_HUMAN	SSGAHGEEGSARIWK	SSGAHGEEGSARMWK	14	15	15/16	3.79e-07	45.6
+CP20	FE3	no	recorded_canonical_parent	sp|P12074|CX6A1_HUMAN	SSGAHGEEGSARIWK	SSGAHGEEGSARMWK	14	15	15/16	3.84e-07	45.6
+CP21	DBI_36_50	no	top_scoring_hit	sp|P07108-5|ACBP_HUMAN	TVGDVNTDRPGLLD	TVGDINTERPGMLD	11	14	14/15	5.65e-05	39.2
+CP21	DBI_36_50	no	recorded_canonical_parent	sp|P07108|ACBP_HUMAN	TVGDVNTDRPGLLD	TVGDINTERPGMLD	11	14	14/15	5.73e-05	39.2
+CP22	ODN	no	top_scoring_hit	sp|P07108-5|ACBP_HUMAN	QATVGDVNTDRPGLLD	QATVGDINTERPGMLD	13	16	16/18	7.54e-07	45.2
+CP22	ODN	no	recorded_canonical_parent	sp|P07108|ACBP_HUMAN	QATVGDVNTDRPGLLD	QATVGDINTERPGMLD	13	16	16/18	7.62e-07	45.2
+CP23	PPIA_InPep	no	top_scoring_hit	sp|Q9H501|ESF1_HUMAN	DITADDEP	DITFDDEP	7	8	8/10	12	23.1
+CP23	PPIA_InPep	no	no_recorded_parent_hit_at_evalue_100								
+CP28	HCNP	no	top_scoring_hit	sp|Q5TBA9|FRY_HUMAN	SQWAGP	SQWAGP	6	6	6/11	15	23.1
+CP28	HCNP	no	recorded_canonical_parent	sp|P30086|PEBP1_HUMAN	DISQWAGPL	DLSKWSGPL	6	9	9/11	43	21.8

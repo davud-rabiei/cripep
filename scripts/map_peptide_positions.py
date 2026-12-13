@@ -23,6 +23,7 @@ MAPPING_COLUMNS = (
 PEPTIDE_RESIDUES = re.compile(r"[ACDEFGHIKLMNPQRSTVWYOU]+")
 PROTEIN_RESIDUES = re.compile(r"[ACDEFGHIKLMNPQRSTVWYOUBJXZ]+")
 ISOFORM_ACCESSION = re.compile(r"(.+)-[0-9]+")
+CHECKED_ISOFORMS_COLUMN = "checked_isoforms"
 
 
 def read_fasta(path):
@@ -62,12 +63,16 @@ def read_fasta(path):
     return proteins
 
 
-def map_peptides(peptide_path, proteins):
+def map_peptides(peptide_path, proteins, *, isoforms_only=False):
     isoforms = {}
     for accession in sorted(proteins):
         match = ISOFORM_ACCESSION.fullmatch(accession)
         if match:
             isoforms.setdefault(match[1], []).append(accession)
+
+    mapping_columns = list(MAPPING_COLUMNS)
+    if isoforms_only:
+        mapping_columns.append(CHECKED_ISOFORMS_COLUMN)
 
     output = []
     with peptide_path.open(encoding="utf-8-sig", newline="") as handle:
@@ -82,7 +87,7 @@ def map_peptides(peptide_path, proteins):
                 f"{peptide_path}: expected columns {', '.join(PEPTIDE_COLUMNS)} "
                 f"or {', '.join(PERSIAN_PEPTIDE_COLUMNS)}"
             )
-        if len(set(fields)) != len(fields) or set(fields).intersection(MAPPING_COLUMNS):
+        if len(set(fields)) != len(fields) or set(fields).intersection(mapping_columns):
             raise ValueError(f"{peptide_path}: duplicate or reserved column names")
 
         for row in reader:
@@ -94,6 +99,9 @@ def map_peptides(peptide_path, proteins):
                 raise ValueError(f"{peptide_path}:{reader.line_num}: invalid peptide ID, accession, or sequence")
 
             candidates = ([parent] if parent in proteins else []) + isoforms.get(parent, [])
+            if isoforms_only:
+                candidates = [accession for accession in candidates if ISOFORM_ACCESSION.fullmatch(accession)]
+                row[CHECKED_ISOFORMS_COLUMN] = "|".join(candidates)
             matches = []
             for accession in candidates:
                 sequence = proteins[accession]
@@ -108,10 +116,15 @@ def map_peptides(peptide_path, proteins):
                 for accession, start, end in matches:
                     output.append(dict(row, matched_accession=accession, start_1idx=start, end_1idx=end))
             else:
-                row["match_status"] = "no_match" if candidates else "parent_missing"
+                if candidates:
+                    row["match_status"] = "no_match"
+                elif isoforms_only and parent in proteins:
+                    row["match_status"] = "no_isoform_in_fasta"
+                else:
+                    row["match_status"] = "parent_missing"
                 output.append(row)
 
-    return fields + list(MAPPING_COLUMNS), output
+    return fields + mapping_columns, output
 
 
 def main():
@@ -119,12 +132,13 @@ def main():
     parser.add_argument("--peptides", required=True, type=Path, help="Input peptide CSV")
     parser.add_argument("--fasta", required=True, type=Path, help="Local parent protein FASTA")
     parser.add_argument("--output", required=True, type=Path, help="Output coordinate CSV")
+    parser.add_argument("--isoforms-only", action="store_true", help="Search only alternative isoform records")
     args = parser.parse_args()
 
     try:
         if args.output.resolve() in {args.peptides.resolve(), args.fasta.resolve()}:
             raise ValueError("output must be separate from both inputs")
-        fields, rows = map_peptides(args.peptides, read_fasta(args.fasta))
+        fields, rows = map_peptides(args.peptides, read_fasta(args.fasta), isoforms_only=args.isoforms_only)
         with args.output.open("w", encoding="utf-8", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=fields)
             writer.writeheader()

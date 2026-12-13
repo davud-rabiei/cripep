@@ -1,0 +1,6 @@
+peptide_id	peptide_name	sequence	status	uniprot_accession	review_status	start_1idx	end_1idx	fasta_header
+CP20	FE3	SSGAHGEEGSARIWKA	no_exact_match					
+CP21	DBI_36_50	TVGDVNTDRPGLLDL	no_exact_match					
+CP22	ODN	QATVGDVNTDRPGLLDLK	no_exact_match					
+CP23	PPIA_InPep	DITADDEPLT	no_exact_match					
+CP28	HCNP	AADISQWAGPL	no_exact_match					

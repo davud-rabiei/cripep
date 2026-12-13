@@ -1,0 +1,15 @@
+Human UniProtKB reference proteome UP000005640, taxonomy 9606.
+UniProt release 2026_04 (04-November-2026).
+Reference download: https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000005640+AND+organism_id%3A9606&format=fasta&includeIsoform=true&compressed=true
+Records: 286017; residues: 112407243; trembl: 243472; named_isoforms: 22131; swissprot: 42545
+FASTA SHA256: c8b81b116cb87cd6f7e8670f947c2c93bfd06137166e78c1b4f5bcc5e9816ad6
+The named_isoforms count is the number of accessions with a hyphenated suffix; unreviewed alternate translations also occur in the reference.
+Exact scan: case-sensitive exact substring on each full FASTA sequence, including overlapping placements.
+BLAST+ 2.17.0, NCBI macOS arm64 portable executable.
+BLASTP executable SHA256: 753f0695a39ba19b2d351b0bb851b6051169b8b9e22c095fd634cc2a93cddf55
+Python 3.11.17. Command: python3.11 scripts/blastp_short_windows.py --blastp /path/to/blastp --fasta /path/to/human_reference.fasta --min-window 29 --word-sizes 2 3 --evalue 100 --output full_queries_blastp.tsv
+Scoring: PAM30, gap open 9, gap extension 1, SEG off, composition-based statistics off, one-hit seeding. BLAST+ default hit cap applies.
+Top alignment summary lists the first hit by bit score and E-value, with accession as a deterministic tie breaker, plus the best hit on the recorded canonical parent, when returned.
+A local alignment of part of the peptide is distinct from an exact full-peptide occurrence. Neither a database sequence match nor a partial hit verifies cellular detection.
+Window sweep: the same reference and scoring, E-value cutoff 1. Command: python3.11 scripts/blastp_short_windows.py --blastp /path/to/blastp --fasta /path/to/human_reference.fasta --min-window 5 --word-sizes 2 3 --evalue 1 --output window_sweep.tsv
+298 distinct queries, 596 query/seed combinations, 2418 report rows including no-hit rows.
