@@ -1,5 +1,9 @@
 # cripep
 
+Phase 0 is complete and frozen at the `phase-0-frozen` tag. The original
+36-candidate input and evidence audit are the historical record of this phase.
+Phase 1 begins with the 35-candidate set for cross-species conservation.
+
 ## Phase 0 peptide coordinates
 
 Run with Python 3.11 and a local FASTA for the parent proteins. The proposed
@@ -70,6 +74,12 @@ isoforms. Use `--fasta` to select a different local reference.
 
 Read the [Materials and Methods and Results](docs/human-proteome-methods-results.md)
 for the manuscript draft and the evidence supporting its reported counts.
+The [representative alignments](results/human_proteome_all36/alignment_views/representative_alignments.tsv)
+include cases illustrated in the [exact-match figure](results/human_proteome_all36/alignment_views/exact_alignments.png)
+and the [partial-match figure](results/human_proteome_all36/alignment_views/partial_alignments.png).
+The CP24 parent alignment shown in the exact-match figure uses the local parent
+panel at an E-value cutoff of 20,000. The table identifies the search scope and
+FASTA checksum for every row.
 
 Use the same reference for both sequence searches. The results in
 `results/human_proteome_all36/` use UniProtKB release `2026_04`. The current
@@ -122,3 +132,40 @@ rodent UniProtKB release named on the command line. Coordinates are 1-based and
 inclusive. Exact placements report the amino acid backbone without testing
 modifications, cleavage, or intracellular detection. Gene labels are the FASTA
 annotations for the records that contain each sequence.
+
+## Phase 1 cross-species conservation
+
+Use [conservation_targets.csv](data/conservation_targets.csv) for the next phase.
+It carries forward 35 candidates, including 31 exact human canonical anchors
+and four exact rat anchors for CP20, CP21, CP22, and CP28. The rat DBI sequence
+anchors CP22, which also has an exact mouse DBI placement in the Phase 0 report.
+CP23 was excluded because the reported peptide does not map exactly to its
+proposed rodent parent. The 36-row discovery and audit files document that decision.
+
+Start from curated orthologs of the **full parent protein** and retain one
+representative sequence per species for the primary comparison. Use the anchor
+accession listed in the active set as the first token of its aligned FASTA
+header. Record the orthology resource, release, species, transcript selection,
+and alignment software and parameters when preparing each alignment. Record
+missing orthologs and poorly aligned intervals separately. Searches for a short
+peptide string across unrelated proteins can be reported separately as motif
+occurrences. Analyze the human and rat anchors with their species labeled.
+
+```zsh
+python3.11 -B scripts/score_peptide_conservation.py \
+  --targets data/conservation_targets.csv \
+  --alignment /path/to/one_parent_ortholog_alignment.fasta \
+  --reference P30279 --min-coverage 0.8 --output P30279_conservation.tsv
+```
+
+The output reports one row per peptide and ortholog record. Identity is the
+fraction of observed anchor positions with identical residues. An internal gap
+bounded by known residues counts as a deletion. Terminal gaps and ambiguous
+residues reduce coverage. Reference-gap columns are omitted from scoring. The
+script scores a window or flank only if its coverage meets the threshold. It
+compares peptide identity with the mean identity of the available, immediately
+adjacent, nonoverlapping flanks of the same length. At protein termini, only a
+full-length flank is used. Report sampling and clade-level summaries before
+making a cross-species claim. Conservation of a region embedded in a protein is
+sequence evidence for that region. Evidence of equivalent peptide release,
+function, or peptide-specific selection requires additional tests.
