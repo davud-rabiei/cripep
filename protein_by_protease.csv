@@ -1,0 +1,53 @@
+﻿Protein,Gene,UniProt,Cleaved by,Protease gene,Protease UniProt,"Cleavage site(s), UniProt numbering"
+Factor XII,F12,P00748,Plasma kallikrein,KLKB1,P03952,Arg353↓Val354 (literature numbering)
+Factor XII,F12,P00748,FXIIa (autoactivation),F12,P00748,not specified
+Prekallikrein,KLKB1,P03952,FXIIa,F12,P00748,Arg371↓Ile372 (UniProt number not checked)
+Factor XI,F11,P03951,FXIIa,F12,P00748,Arg387↓Ile388
+Factor XI,F11,P03951,Thrombin,F2,P00734,Arg387↓Ile388
+Factor XI,F11,P03951,FXIa (autoactivation),F11,P03951,same bond (not checked)
+Factor IX,F9,P00740,FXIa,F11,P03951,Arg191↓Ala192; Arg226↓Val227
+Factor IX,F9,P00740,FVIIa,F7,P08709,Arg191↓Ala192; Arg226↓Val227
+Factor IX,F9,P00740,Plasma kallikrein,KLKB1,P03952,Arg191↓Ala192; Arg226↓Val227
+Factor X,F10,P00742,FIXa (with FVIIIa),F9,P00740,Arg234↓Ile235
+Factor X,F10,P00742,FVIIa (with TF),F7,P08709,Arg234↓Ile235
+Factor VII,F7,P08709,FXa,F10,P00742,Arg152↓Ile153 (mature numbering; UniProt not checked)
+Factor VII,F7,P08709,FVIIa (autoactivation),F7,P08709,Arg152↓Ile153 (mature numbering)
+Factor VII,F7,P08709,FSAP,HABP2,Q14520,Arg152↓Ile153 (mature numbering)
+Factor VII,F7,P08709,FIXa,F9,P00740,Arg152↓Ile153 (mature numbering)
+Prothrombin,F2,P00734,FXa (with FVa),F10,P00742,Arg363↓Ile364
+Prothrombin,F2,P00734,FXa,F10,P00742,Arg314↓Thr315 (derived)
+Prothrombin,F2,P00734,Thrombin / FXa (autocatalytic),F2 / F10,P00734 / P00742,Arg327↓Thr328 (derived)
+Protein C,PROC,P04070,Thrombin (with thrombomodulin),F2,P00734,Arg211↓Leu212 (inferred)
+TAFI,CPB2,Q96IY4,Thrombin (with thrombomodulin),F2,P00734,Arg114↓Ala115
+TAFI,CPB2,Q96IY4,Plasmin,PLG,P00747,not checked
+Plasminogen,PLG,P00747,tPA,PLAT,P00750,Arg580↓Val581
+Plasminogen,PLG,P00747,uPA,PLAU,P00749,Arg580↓Val581
+Plasminogen,PLG,P00747,Plasmin (Glu→Lys),PLG,P00747,Lys77↓Lys78 (mature numbering)
+pro-uPA,PLAU,P00749,Plasmin,PLG,P00747,Lys158↓Ile159
+pro-uPA,PLAU,P00749,Plasma kallikrein,KLKB1,P03952,Lys158↓Ile159
+pro-uPA,PLAU,P00749,FSAP,HABP2,Q14520,Lys158↓Ile159
+Factor XIII A,F13A1,P00488,Thrombin,F2,P00734,Arg38↓Gly39
+Factor V,F5,P12259,Thrombin,F2,P00734,Arg737↓Ser738; Arg1046↓Thr1047; Arg1573↓Ser1574
+Factor V,F5,P12259,FXa,F10,P00742,Arg1573↓Ser1574; Arg1793↓Leu1794
+Factor V,F5,P12259,FVIIa (with TF),F7,P08709,Arg737↓Ser738; Arg1220↓Asn1221
+Factor V,F5,P12259,APC,PROC,P04070,Arg534↓Gly535; Arg334↓Asn335; Arg707↓Lys708
+Factor V,F5,P12259,Plasmin,PLG,P00747,not checked
+Factor VIII,F8,P00451,Thrombin,F2,P00734,Arg391↓Ser392; Arg759↓Ser760; Arg1708↓Ser1709
+Factor VIII,F8,P00451,APC,PROC,P04070,Arg355↓Met356 (verified); Arg581↓Gly582 (derived)
+Factor VIII,F8,P00451,FXa,F10,P00742,Arg355↓Met356
+Factor VIII,F8,P00451,Plasmin,PLG,P00747,Lys55↓Ser56; Arg391↓Ser392; Arg759↓Ser760; Arg1708↓Ser1709; Arg1740↓Ala1741
+HMWK (kininogen-1),KNG1,P01042,Plasma kallikrein,KLKB1,P03952,bradykinin release (numbers not checked)
+Protein S,PROS1,P07225,Thrombin,F2,P00734,not checked
+Fibrinogen alpha,FGA,P02671,Thrombin,F2,P00734,Arg35↓Gly36 (FpA)
+Fibrinogen alpha,FGA,P02671,Thrombin,F2,P00734,Arg38↓Val39
+Fibrinogen alpha,FGA,P02671,Plasmin,PLG,P00747,Arg35↓Gly36; Arg38↓Val39
+Fibrinogen beta,FGB,P02675,Thrombin,F2,P00734,Arg44↓Gly45 (FpB)
+Fibrinogen beta,FGB,P02675,Plasmin,PLG,P00747,Lys51↓Lys52; Arg72↓Ala73; Lys77↓Ala78; Lys83↓Lys84
+Fibrinogen gamma,FGG,P02679,Plasmin,PLG,P00747,not checked
+VWF,VWF,P04275,ADAMTS13,ADAMTS13,Q76LX8,Tyr1605↓Met1606
+PAR1,F2R,P25116,Thrombin,F2,P00734,Arg41↓Ser42
+PAR3,F2RL2,O00254,Thrombin,F2,P00734,Lys38↓Thr39
+PAR4,F2RL3,Q96RI0,Thrombin,F2,P00734,Arg47↓Gly48
+PAR4,F2RL3,Q96RI0,Cathepsin G,CTSG,P08311,not checked
+PAR2,F2RL1,P55085,FVIIa (with TF),F7,P08709,not checked
+PAR2,F2RL1,P55085,FXa,F10,P00742,not checked
