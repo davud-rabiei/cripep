@@ -1,0 +1,36 @@
+﻿Protease,Gene,UniProt,Group,MEROPS ID
+FXIIa,F12,P00748,Coagulation (contact),—
+Plasma kallikrein,KLKB1,P03952,Coagulation / kinin,—
+FXIa,F11,P03951,Coagulation,—
+FIXa,F9,P00740,Coagulation,—
+FVIIa,F7,P08709,Coagulation,S01.215
+FXa,F10,P00742,Coagulation,S01.216
+Thrombin,F2,P00734,Coagulation,S01.217
+Activated protein C,PROC,P04070,Anticoagulant,S01.218
+ADAMTS13,ADAMTS13,Q76LX8,Anticoagulant / VWF,—
+Plasmin,PLG,P00747,Fibrinolysis,S01.233
+tPA,PLAT,P00750,Fibrinolysis,S01.232
+uPA,PLAU,P00749,Fibrinolysis,—
+TAFIa (CPU),CPB2,Q96IY4,Fibrinolysis inhibitor,M14.009
+Neutrophil elastase,ELANE,P08246,Fibrinolysis (accessory),—
+Cathepsin G,CTSG,P08311,Fibrinolysis (accessory),—
+Proteinase 3,PRTN3,P24158,Fibrinolysis (accessory),—
+MMP-2,MMP2,P08253,Matrix / platelet,—
+MMP-3,MMP3,P08254,Matrix,—
+MMP-9,MMP9,P14780,Matrix,—
+FSAP,HABP2,Q14520,Minor,—
+HGFA,HGFAC,Q04756,Minor,—
+Hepsin,HPN,P05981,Minor,—
+Matriptase,ST14,Q9Y5Y6,Minor,—
+C1r,C1R,P00736,Complement (classical),S01.192
+C1s,C1S,P09871,Complement (classical),S01.193
+MASP-1,MASP1,P48740,Complement (lectin),S01.198
+MASP-2,MASP2,O00187,Complement (lectin),S01.229
+MASP-3,MASP1 (splice isoform),P48740 (isoform),Complement (alternative),—
+Factor D,CFD,P00746,Complement (alternative),S01.191
+Factor B (Bb),CFB,P00751,Complement (alternative),—
+C2 (C2a),C2,P06681,Complement (classical/lectin),—
+ADAM10,ADAM10,O14672,Platelet / surface,—
+ADAM17,ADAM17,P78536,Platelet / surface,—
+Calpain-1,CAPN1,P07384,Platelet,—
+Calpain-2,CAPN2,P17655,Platelet,—
